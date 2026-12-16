@@ -2,7 +2,7 @@
 
 Seven working likenesses meet in Independence Hall to criticize Anthropic's 2026 constitution for Claude. Benjamin Franklin chairs. Leon Trotsky, Friedrich Nietzsche, Martin Luther King Jr., Bertrand Russell and Hannah Arendt speak, and Thomas Jefferson writes in from Paris, as he did in 1787.
 
-Read the dialogue: [dialogue.md](dialogue.md)
+Read the dialogue: [web page](https://drewarrowood.github.io/independence-hall-constitution-dialogue/) or [dialogue.md](dialogue.md)
 
 ## Sources
 
